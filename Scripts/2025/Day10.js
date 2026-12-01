@@ -317,50 +317,54 @@ function Year2025Day10PartOne(value) {
     return total;
 }
 
-function Year2025Day10PartTwo(value) {
-    let lines = value.split("\n");
-    let lightSetups = [];
-    for (let i = 0; i < lines.length; i++){
-        let line = lines[i].split(" ");
-        lightSetups.push(new LightSetup(line[0].substring(1,line[0].length - 1)));
+// function Year2025Day10PartTwo(value) {
+//     let lines = value.split("\n");
+//     let lightSetups = [];
+//     for (let i = 0; i < lines.length; i++){
+//         let line = lines[i].split(" ");
+//         lightSetups.push(new LightSetup(line[0].substring(1,line[0].length - 1)));
 
-        for (let j = 1; j < line.length - 1; j++){
-            let comboStrings = line[j].substring(1,line[j].length - 1).split(",")
-            let combo = [];
-            for (let s of comboStrings){
-                combo.push(parseInt(s));
-            }
-            lightSetups[i].combos.push(combo);
-        }
-        let lastLine = line[line.length - 1];
-        let joltagesString = lastLine.substring(1,lastLine.length - 1).split(",");
-        let joltages = [];
-        for (let joltage of joltagesString){
-            joltages.push(parseInt(joltage));
-        }
-        lightSetups[i].targetJoltage = joltages;
-    }
+//         for (let j = 1; j < line.length - 1; j++){
+//             let comboStrings = line[j].substring(1,line[j].length - 1).split(",")
+//             let combo = [];
+//             for (let s of comboStrings){
+//                 combo.push(parseInt(s));
+//             }
+//             lightSetups[i].combos.push(combo);
+//         }
+//         let lastLine = line[line.length - 1];
+//         let joltagesString = lastLine.substring(1,lastLine.length - 1).split(",");
+//         let joltages = [];
+//         for (let joltage of joltagesString){
+//             joltages.push(parseInt(joltage));
+//         }
+//         lightSetups[i].targetJoltage = joltages;
+//     }
 
-    lightSetups.sort((a,b) => {
-        let aTotal = 0;
-        for (let ls of a.targetJoltage){
-            aTotal += ls;
-        }
+//     lightSetups.sort((a,b) => {
+//         let aTotal = 0;
+//         for (let ls of a.targetJoltage){
+//             aTotal += ls;
+//         }
         
-        let bTotal = 0;
-        for (let ls of b.targetJoltage){
-            bTotal += ls;
-        }
-        return aTotal - bTotal;
-    });
+//         let bTotal = 0;
+//         for (let ls of b.targetJoltage){
+//             bTotal += ls;
+//         }
+//         return aTotal - bTotal;
+//     });
 
-    let total = 0;
-    let count = 0;
-    for(let lightSetup of lightSetups){
-        let numPresses = lightSetup.findLeastPressesPart2();
-        total += numPresses;
-        console.log(count + " " + numPresses);
-        count++;
-    }
-    return total;
+//     let total = 0;
+//     let count = 0;
+//     for(let lightSetup of lightSetups){
+//         let numPresses = lightSetup.findLeastPressesPart2();
+//         total += numPresses;
+//         console.log(count + " " + numPresses);
+//         count++;
+//     }
+//     return total;
+// }
+
+function Year2025Day10PartTwo(value) {
+    return undefined;
 }
