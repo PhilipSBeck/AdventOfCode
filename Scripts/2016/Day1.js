@@ -1,4 +1,4 @@
-function Year2015Day1PartOne(value) {
+function Year2016Day1PartOne(value) {
     let moves = value.split(", ");
 
     let dirs = [
@@ -33,7 +33,7 @@ function Year2015Day1PartOne(value) {
     return Math.abs(pos.x) + Math.abs(pos.y);
 }
 
-function Year2015Day1PartTwo(value) {
+function Year2016Day1PartTwo(value) {
     let moves = value.split(", ");
 
     let dirs = [

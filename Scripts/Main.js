@@ -46,7 +46,7 @@ function SetDaysForYear(selection = 1) {
         newOption.innerText = i;
         
         CurrentFunction = "Year" + year + "Day" + i;
-        if (typeof window[CurrentFunction + "PartOne"] === "function" || typeof window[CurrentFunction + "PartTne"] === "function")
+        if (typeof window[CurrentFunction + "PartOne"] === "function" || typeof window[CurrentFunction + "PartTwo"] === "function")
         {
             daySelection.appendChild(newOption);
         }
